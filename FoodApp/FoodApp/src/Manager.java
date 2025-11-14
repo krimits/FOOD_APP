@@ -105,7 +105,7 @@ public class Manager {
                         } catch (IOException ioException) {
                             ioException.printStackTrace();
                         } catch (ClassNotFoundException e) {
-                            // TODO Auto-generated catch block
+                            System.err.println("Error: Unexpected response type from server. Class not found: " + e.getMessage());
                             e.printStackTrace();
                         } finally {
                             try {
